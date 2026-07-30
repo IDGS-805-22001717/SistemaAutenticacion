@@ -1,0 +1,350 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\intefaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\intefaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\intefaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\intefaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\dto\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\dto\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\intefaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\intefaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\configuration\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\configuration\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\migrations\\20260711151640_inityalidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\migrations\\20260711151640_inityalidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\josue\\documents\\905\\web\\authenticationsystem\\authenticationapi\\migrations\\20260717022356_correccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\migrations\\20260717022356_correccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Program.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Program.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Program.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAwKYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:55:53.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Services\\UserService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Services\\UserService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA5wAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T02:36:11.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Intefaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Intefaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Intefaces\\IUserService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Intefaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T02:29:18.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Services\\AuthService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Services\\AuthService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwC0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T16:01:59.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Intefaces\\ITokenService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Intefaces\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Intefaces\\ITokenService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Intefaces\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:34:28.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwFIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T16:16:09.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-18T14:32:15.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Intefaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Intefaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Intefaces\\IAuthService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Intefaces\\IAuthService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:38:37.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T02:46:59.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260717022356_correccion.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Migrations\\20260717022356_correccion.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Migrations\\20260717022356_correccion.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Migrations\\20260717022356_correccion.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Migrations\\20260717022356_correccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T02:23:57.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\DTO\\UserDto.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\DTO\\UserDto.cs",
+              "RelativeToolTip": "AuthenticationAPI\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T02:24:55.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\DTO\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\DTO\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\DTO\\AuthResponseDto.cs",
+              "RelativeToolTip": "AuthenticationAPI\\DTO\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:29:58.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\DTO\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\DTO\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\DTO\\LoginRequestDto.cs",
+              "RelativeToolTip": "AuthenticationAPI\\DTO\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:27:01.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\DTO\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\DTO\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\DTO\\RegisterRequestDto.cs",
+              "RelativeToolTip": "AuthenticationAPI\\DTO\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:23:20.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:31:41.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Services\\TokenService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:42:17.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Configuration\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Configuration\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Configuration\\JwtSettings.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Configuration\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:49:05.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:38:00.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260711151640_InityalIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Migrations\\20260711151640_InityalIdentity.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Migrations\\20260711151640_InityalIdentity.cs",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\Migrations\\20260711151640_InityalIdentity.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Migrations\\20260711151640_InityalIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:16:41.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\josue\\Documents\\905\\Web\\AuthenticationSystem\\AuthenticationAPI\\appsettings.json",
+              "RelativeToolTip": "AuthenticationAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-11T15:13:45.064Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

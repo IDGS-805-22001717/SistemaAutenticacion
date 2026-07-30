@@ -1,0 +1,39 @@
+<main class="landing">
+  <div class="landing-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+
+  </header>
+
+  <section class="hero">
+    <h1>
+      Sistema de autenticación en Angular
+    </h1>
+    <br>
+    <span>Angular · ASP.NET Core · Microsoft Identity</span>
+
+
+    <div class="hero-actions">
+      <button class="btn btn-primary btn-lg" type="button" (click)="openLogin()">Iniciar sesión</button>
+      <button class="btn btn-outline btn-lg" type="button" (click)="openRegister()">Registrar usuario</button>
+    </div>
+
+
+  </section>
+
+
+
+  @if (activeModal() === 'register') {
+    <app-register-modal
+      (closed)="closeModal()"
+      (switchToLogin)="openLogin()"
+    />
+  }
+
+  @if (activeModal() === 'login') {
+    <app-login-modal
+      (closed)="closeModal()"
+      (switchToRegister)="openRegister()"
+    />
+  }
+</main>

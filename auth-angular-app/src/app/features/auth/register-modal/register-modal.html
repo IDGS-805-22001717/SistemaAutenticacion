@@ -1,0 +1,95 @@
+<div class="overlay" (click)="onOverlayClick($event)">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="register-title">
+    <button class="modal-close" type="button" (click)="close()" aria-label="Cerrar">✕</button>
+
+
+    <h2 id="register-title">Registro de usuario</h2>
+
+    <form #registerForm="ngForm" (ngSubmit)="onSubmit(registerForm)" novalidate>
+      <div class="field">
+        <label for="nombre">Nombre completo</label>
+        <input
+          id="nombre"
+          name="nombreCompleto"
+          type="text"
+          placeholder="Ej. Ana García López"
+          [(ngModel)]="nombreCompleto"
+          #nombreRef="ngModel"
+          required
+          minlength="3"
+          maxlength="200"
+          [class.invalid]="nombreRef.invalid && nombreRef.touched"
+        />
+        @if (nombreRef.invalid && nombreRef.touched) {
+          <span class="field-error">Ingresa tu nombre completo (mínimo 3 caracteres).</span>
+        }
+      </div>
+
+      <div class="field">
+        <label for="reg-email">Correo electrónico</label>
+        <input
+          id="reg-email"
+          name="email"
+          type="email"
+          placeholder="tucorreo@ejemplo.com"
+          [(ngModel)]="email"
+          #emailRef="ngModel"
+          required
+          email
+          [class.invalid]="emailRef.invalid && emailRef.touched"
+        />
+        @if (emailRef.invalid && emailRef.touched) {
+          <span class="field-error">Ingresa un correo electrónico válido.</span>
+        }
+      </div>
+
+      <div class="field">
+        <label for="reg-password">Contraseña</label>
+        <input
+          id="reg-password"
+          name="password"
+          type="password"
+          placeholder="••••••••"
+          [(ngModel)]="password"
+          #passwordRef="ngModel"
+          required
+          minlength="8"
+          [class.invalid]="(passwordRef.invalid || !passwordMeetsPolicy) && passwordRef.touched"
+        />
+        <span class="field-hint">Mínimo 8 caracteres, con mayúscula, minúscula, número y símbolo.</span>
+        @if (passwordRef.touched && !passwordMeetsPolicy && password.length > 0) {
+          <span class="field-error">La contraseña no cumple los requisitos de seguridad.</span>
+        }
+      </div>
+
+      <div class="field">
+        <label for="reg-confirm">Confirmar contraseña</label>
+        <input
+          id="reg-confirm"
+          name="confirmPassword"
+          type="password"
+          placeholder="••••••••"
+          [(ngModel)]="confirmPassword"
+          #confirmRef="ngModel"
+          required
+          [class.invalid]="passwordsMismatch && confirmRef.touched"
+        />
+        @if (passwordsMismatch && confirmRef.touched) {
+          <span class="field-error">Las contraseñas no coinciden.</span>
+        }
+      </div>
+
+      @if (serverError()) {
+        <div class="form-alert">{{ serverError() }}</div>
+      }
+
+      <div class="modal-actions">
+        <button class="btn btn-outline" type="button" (click)="close()">Cancelar</button>
+        <button class="btn btn-primary" type="submit" [disabled]="submitting()">
+          {{ submitting() ? 'Registrando…' : 'Registrar' }}
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>

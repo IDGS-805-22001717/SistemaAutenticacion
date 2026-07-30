@@ -1,0 +1,58 @@
+<div class="overlay" (click)="onOverlayClick($event)">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="login-title">
+    <button class="modal-close" type="button" (click)="close()" aria-label="Cerrar">✕</button>
+
+
+    <h2 id="login-title">Inicia sesión</h2>
+
+    <form #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)" novalidate>
+      <div class="field">
+        <label for="login-email">Correo electrónico</label>
+        <input
+          id="login-email"
+          name="email"
+          type="email"
+          placeholder="tucorreo@ejemplo.com"
+          [(ngModel)]="email"
+          #emailRef="ngModel"
+          required
+          email
+          [class.invalid]="emailRef.invalid && emailRef.touched"
+        />
+        @if (emailRef.invalid && emailRef.touched) {
+          <span class="field-error">Ingresa un correo electrónico válido.</span>
+        }
+      </div>
+
+      <div class="field">
+        <label for="login-password">Contraseña</label>
+        <input
+          id="login-password"
+          name="password"
+          type="password"
+          placeholder="••••••••"
+          [(ngModel)]="password"
+          #passwordRef="ngModel"
+          required
+          [class.invalid]="passwordRef.invalid && passwordRef.touched"
+        />
+        @if (passwordRef.invalid && passwordRef.touched) {
+          <span class="field-error">Ingresa tu contraseña.</span>
+        }
+      </div>
+
+      @if (serverError()) {
+        <div class="form-alert">{{ serverError() }}</div>
+      }
+
+      <div class="modal-actions">
+        <button class="btn btn-outline" type="button" (click)="close()">Cancelar</button>
+        <button class="btn btn-primary" type="submit" [disabled]="submitting()">
+          {{ submitting() ? 'Entrando…' : 'Entrar' }}
+        </button>
+      </div>
+
+
+    </form>
+  </div>
+</div>

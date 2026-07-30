@@ -1,0 +1,36 @@
+<main class="usuario-page">
+  <div class="usuario-glow" aria-hidden="true"></div>
+
+  <div class="usuario-card">
+
+    <h1>Bienvenido:  {{ user()?.nombre }}</h1>
+
+    <dl class="detail-list">
+      <div class="detail-row">
+        <dt>Nombre completo</dt>
+        <dd>{{ user()?.nombre }}</dd>
+      </div>
+      <div class="detail-row">
+        <dt>Correo electrónico</dt>
+        <dd>{{ user()?.email }}</dd>
+      </div>
+
+      <div class="detail-row">
+        <dt>Token JWT</dt>
+        <dd>
+          <div class="token-box">
+            <code>{{ token() }}</code>
+          </div>
+        </dd>
+      </div>
+      <div class="detail-row">
+        <dt>Roles asignados</dt>
+        <dd>{{ user()?.roles?.join(', ') }}</dd>
+      </div>
+    </dl>
+
+    <button class="btn btn-outline btn-block" type="button" (click)="logout()" [disabled]="loggingOut()">
+      {{ loggingOut() ? 'Cerrando sesión…' : 'Cerrar sesión' }}
+    </button>
+  </div>
+</main>
